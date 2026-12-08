@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+    app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp" app:cardElevation="2dp"
+    app:strokeColor="#E0EAE3" app:strokeWidth="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal" android:padding="16dp">
+        <ImageView android:id="@+id/portada" android:layout_width="92dp" android:layout_height="122dp"
+            android:background="#EDF3EF" android:contentDescription="Portada de edición" android:scaleType="centerCrop" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="16dp" android:orientation="vertical">
+            <TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="#20372A" android:textSize="17sp" android:textStyle="bold" />
+            <TextView android:id="@+id/meta" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textColor="#197044" android:textSize="13sp" android:textStyle="bold" />
+            <TextView android:id="@+id/fecha" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:textColor="#647269" android:textSize="12sp" />
+            <TextView android:id="@+id/doi" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:ellipsize="end" android:maxLines="1" android:textColor="#7B877F" android:textSize="11sp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="Ver artículos  ›" android:textColor="#17623B" android:textSize="13sp" android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

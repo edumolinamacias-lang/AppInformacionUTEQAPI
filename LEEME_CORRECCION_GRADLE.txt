@@ -1,0 +1,17 @@
+CORRECCION DE CONFIGURACION GRADLE - AGP 9
+
+1. Cierra Android Studio.
+2. Descomprime este ZIP en una carpeta NUEVA.
+3. En Android Studio selecciona Open y abre la carpeta AppInformacionUTEQ-API-REST de esta extraccion.
+4. No abras la carpeta anterior llamada AppInformacionUTEQ_API_REST_configuracion_corregida.
+5. Ejecuta Sync Project with Gradle Files y luego Build > Rebuild Project.
+
+Cambios: el plugin com.android.application se declara en el build.gradle.kts raiz con apply false y se aplica unicamente en :app. Se elimina el plugin org.jetbrains.kotlin.android, porque AGP 9 incorpora soporte Kotlin integrado. compileSdk = 35 permanece en app/build.gradle.kts, dentro del bloque android.
+
+
+MEJORAS DE INTERFAZ Y NAVEGACION
+- Se mejoro la cabecera institucional y el espaciado de las listas.
+- Se rediseñaron las tarjetas de revistas, ediciones y artículos.
+- Se agregó una flecha de retroceso en pantallas secundarias.
+- El visor HTML incluye barra superior y permite volver dentro del historial web.
+- La pantalla principal (Revistas) no muestra flecha de retorno.
